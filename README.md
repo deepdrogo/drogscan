@@ -10,16 +10,16 @@
 
 ### Trace Risk. See Connections.
 
-<img src="https://img.shields.io/badge/Category-Compliance-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Category: Compliance"/>
-<img src="https://img.shields.io/badge/Status-New-c9a855?style=for-the-badge&labelColor=0d0d0d" alt="Status: New"/>
-<a href="https://drogscan.com/"><img src="https://img.shields.io/badge/Website-drogscan.com-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<a href="https://t.me/DrogScanBot"><img src="https://img.shields.io/badge/Telegram-%40DrogScanBot-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<img src="https://img.shields.io/badge/Source-private%20repository-1a1a1a?style=for-the-badge&labelColor=0d0d0d&logo=github&logoColor=white" alt="Source: private repository"/>
-<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9a855?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
+<img src="https://img.shields.io/badge/Category-Compliance-c9c9c9?style=for-the-badge&labelColor=0a0a0a" alt="Category: Compliance"/>
+<img src="https://img.shields.io/badge/Status-New-c9c9c9?style=for-the-badge&labelColor=0a0a0a" alt="Status: New"/>
+<a href="https://drogscan.com/"><img src="https://img.shields.io/badge/Website-drogscan.com-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://t.me/DrogScanBot"><img src="https://img.shields.io/badge/Telegram-%40DrogScanBot-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<img src="https://img.shields.io/badge/Source-private%20repository-1f1f1f?style=for-the-badge&labelColor=0a0a0a&logo=github&logoColor=white" alt="Source: private repository"/>
+<a href="https://drogoz.network"><img src="https://img.shields.io/badge/Part%20of-Drogoz%20Network-c9c9c9?style=for-the-badge&labelColor=000000" alt="Part of Drogoz Network"/></a>
 
 <br/>
 
-<a href="https://drogscan.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a>  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9a855?style=for-the-badge" alt="Demo"/></a>
+<a href="https://drogscan.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20Website-ffffff?style=for-the-badge" alt="Website"/></a>  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%F0%9F%8E%A5%20%20Free%20live%20demonstration-c9c9c9?style=for-the-badge" alt="Demo"/></a>
 
 </div>
 
@@ -165,32 +165,32 @@ DrogScan supports **16 networks** — Ethereum, BNB Smart Chain, Polygon, Arbitr
 
 ## 🖼️ Screenshots
 
-> The official key visual and real screenshots from [drogscan.com](https://drogscan.com/) — the public site and the signed-in product (a live AML report of a public TRON address).
+> Screenshots from the [DrogScan website](https://drogscan.com/) and its [public guides](https://drogscan.com/help).
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-og.png" alt="DrogScan — Trace Risk. See Connections. Blockchain AML intelligence · historical risk tracking · relationship graphs"/><br/><sub>DrogScan — Trace Risk. See Connections. Blockchain AML intelligence · historical risk tracking · relationship graphs</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-networks.png" alt="AML Scan — paste any address; 16 supported networks, detected automatically"/><br/><sub>AML Scan — paste any address; 16 supported networks, detected automatically</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-og.png" alt="DrogScan network activity overview"/><br/><sub>DrogScan network activity overview</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-networks.png" alt="DrogScan security and privacy controls"/><br/><sub>DrogScan security and privacy controls</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-landing.png" alt="drogscan.com — the landing page with a live session preview: scan, compare, relationships, report"/><br/><sub>drogscan.com — the landing page with a live session preview: scan, compare, relationships, report</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-report.png" alt="AML Report — DrogScan risk level, provider score, risk indicators and exposure details with hop distance, volume and share"/><br/><sub>AML Report — DrogScan risk level, provider score, risk indicators and exposure details with hop distance, volume and share</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-landing.png" alt="DrogScan homepage and public activity feed"/><br/><sub>DrogScan homepage and public activity feed</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-report.png" alt="Guide to reading an AML report"/><br/><sub>Guide to reading an AML report</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-profile.png" alt="Address profile — exchanges, DEXs, mixers, NFT, malicious associations and identity signals; behavior distribution"/><br/><sub>Address profile — exchanges, DEXs, mixers, NFT, malicious associations and identity signals; behavior distribution</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-counterparties.png" alt="Counterparties ranked by volume and the transaction investigation with hashes"/><br/><sub>Counterparties ranked by volume and the transaction investigation with hashes</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-profile.png" alt="Guide to comparing wallet history"/><br/><sub>Guide to comparing wallet history</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-counterparties.png" alt="Counterparty activity and AI interpretation"/><br/><sub>Counterparty activity and AI interpretation</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-ai.png" alt="AI interpretation — executive summary, current risk assessment, primary activity and findings, generated only from the normalized evidence"/><br/><sub>AI interpretation — executive summary, current risk assessment, primary activity and findings, generated only from the normalized evidence</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-risk-history.png" alt="Historical risk tracking — every scan is an immutable snapshot; the chart shows how a wallet's risk changed over time"/><br/><sub>Historical risk tracking — every scan is an immutable snapshot; the chart shows how a wallet's risk changed over time</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-ai.png" alt="Multi Scan guide for reviewing several addresses"/><br/><sub>Multi Scan guide for reviewing several addresses</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-risk-history.png" alt="Wallet risk history chart"/><br/><sub>Wallet risk history chart</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-relationships.png" alt="Relationship mapping — a deterministic, interactive graph of direct connections and shared counterparties"/><br/><sub>Relationship mapping — a deterministic, interactive graph of direct connections and shared counterparties</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-live-graph.png" alt="Live 3D network scene — nodes, transfers, the scanner ring and hop depth, with anonymised live activity"/><br/><sub>Live 3D network scene — nodes, transfers, the scanner ring and hop depth, with anonymised live activity</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-relationships.png" alt="Relationship graph and shared counterparties"/><br/><sub>Relationship graph and shared counterparties</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-live-graph.png" alt="Guide to exploring relationships between addresses"/><br/><sub>Guide to exploring relationships between addresses</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="assets/drogscan-screening.png" alt="AML wallet screening — risk score and indicators, counterparty intelligence"/><br/><sub>AML wallet screening — risk score and indicators, counterparty intelligence</sub></td>
-<td width="50%" align="center"><img src="assets/drogscan-telegram.png" alt="Telegram bot — AML scan, Multi Scan & relationships, secure linking, deposits and reports"/><br/><sub>Telegram bot — AML scan, Multi Scan & relationships, secure linking, deposits and reports</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-screening.png" alt="Wallet screening and risk indicators"/><br/><sub>Wallet screening and risk indicators</sub></td>
+<td width="50%" align="center"><img src="assets/drogscan-telegram.png" alt="Telegram bot commands and reports"/><br/><sub>Telegram bot commands and reports</sub></td>
 </tr>
 </table>
 
@@ -201,7 +201,7 @@ DrogScan supports **16 networks** — Ethereum, BNB Smart Chain, Polygon, Arbitr
 **From a wallet address to actionable intelligence**
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1a1a1a', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9a855', 'lineColor': '#c9a855', 'secondaryColor': '#0d0d0d', 'tertiaryColor': '#0d0d0d', 'clusterBkg': '#0d0d0d', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0d0d0d', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
+%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#1f1f1f', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#c9c9c9', 'lineColor': '#c9c9c9', 'secondaryColor': '#0a0a0a', 'tertiaryColor': '#0a0a0a', 'clusterBkg': '#0a0a0a', 'clusterBorder': '#404040', 'edgeLabelBackground': '#0a0a0a', 'fontFamily': 'Inter, Segoe UI, sans-serif' } } }%%
 flowchart LR
     A["Wallet address<br/>+ network (16 supported)"] --> B["Collect provider intelligence<br/>risk · labels · profile · behavior<br/>counterparties · transactions"]
     B --> C["Normalize<br/>immutable snapshot · per section status"]
@@ -252,7 +252,7 @@ flowchart LR
 **A live demonstration is 100% free on every product.**<br/>
 See DrogScan in action before you pay — our agent gets in touch and walks you through a live demonstration.
 
-<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9a855?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
+<a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/Request%20a%20free%20demonstration%20on%20Telegram-c9c9c9?style=for-the-badge&logo=telegram&logoColor=black" alt="Request a demonstration"/></a>
 
 <sub>Registration is handled by our team — get in touch and receive personal access.</sub>
 
@@ -284,12 +284,12 @@ See DrogScan in action before you pay — our agent gets in touch and walks you 
   <b>Made by <a href="https://drogoz.network">Drogoz Network</a></b><br/>
   <sub>One network — all your services · Premium SaaS Network</sub>
   <br/><br/>
-  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0d0d0d?style=flat-square" alt="Profile"/></a>
-  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1a1a1a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1a1a1a?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1a1a1a?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/deepdrogo/deepdrogo"><img src="https://img.shields.io/badge/%E2%86%90%20Back%20to%20the%20Drogoz%20Network%20profile-0a0a0a?style=flat-square" alt="Profile"/></a>
+  <a href="https://drogoz.network"><img src="https://img.shields.io/badge/drogoz.network-1f1f1f?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://t.me/drogoz"><img src="https://img.shields.io/badge/%40drogoz-1f1f1f?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:hello@drogoz.network"><img src="https://img.shields.io/badge/hello%40drogoz.network-1f1f1f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <br/><br/>
-  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/drog-ai">Drog AI</a> · <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a></sub>
+  <sub><b>More from the network:</b> <a href="https://github.com/deepdrogo/mymask-ai">MyMask AI</a> · <a href="https://github.com/deepdrogo/replika">Replika</a> · <a href="https://github.com/deepdrogo/lidaro-ai">Lidaro AI</a> · <a href="https://github.com/deepdrogo/imperatori">IMPERATORI</a> · <a href="https://github.com/deepdrogo/zoi-talks">ZOI Talks</a> · <a href="https://github.com/deepdrogo/riderswap-io">RiderSwap</a> · <a href="https://github.com/deepdrogo/verifhub-ai">VerifHub AI</a> · <a href="https://github.com/deepdrogo/vadira-net">Vadira</a> · <a href="https://github.com/deepdrogo/skriper-io">Skriper</a> · <a href="https://github.com/deepdrogo/mytasker">MyTasker</a> · <a href="https://github.com/deepdrogo/mamont-tech">Mamont</a></sub>
   <br/><br/>
   <sub>© 2026 Drogoz Network. All rights reserved. Provided strictly for lawful use — see the <a href="https://drogoz.network/legal/">Legal Center</a>. Each user is solely responsible for how they use the software.</sub>
 </div>
